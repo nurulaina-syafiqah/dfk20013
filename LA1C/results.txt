@@ -1,0 +1,31 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: NURUL AINA SYAFIQAH DIT2D
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  |Styled with colors,padding and      |btn, btn-primary, btn-secondary
+         |rounded corners                     |  
+Card     |Grouped content in a bordered box   |card,card-body,card-tittle,card-text
+         |with padding                        |
+Table    |Added spacing,borders and striped   |table,table-striped,table-bordered
+         |rows                                |
+Grid     |Arranged layout into responsive top |container, row, col ,col-md-4
+         |bar                                 |
+Navbar   |Turned plain links into a responsive|navbar,navbar-expand-lg,navbar-nav,nav-link
+         |top bar                             |
+Alert    |Styled text into colored            |alert,alert-success,alert-warning
+         |notification boxes                  |
+Modal    |Turned text into an interactive     |modal,modal-dialog,modal-content,modal-body
+         |pop-up dialog                       |
+
+At phone width (375 px):
+- Plain blocks     :Stacked vertically with no padding ,causing cramped text or horizontal scrolling. 
+- Bootstrap blocks :Columns stacked neatly to fit screen width and navbar collapsed into a toggle button.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+-Modal (open/close pop-up),Navbar (mobile toggle menu) and dimissible Alerts
+
+Which classes made the biggest difference, and why?
+-Grid classes (container,row,col-*) because they instantly created a clean, responsive layout for both dekstop and mobile without custom CSS
+
+One situation where Bootstrap might not be the best choice:
+-When creating a umique, custom design where overriding Bootsstrap's default styles takes more work than writting CSS from scratch
